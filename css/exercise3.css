@@ -1,0 +1,183 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.5;               /*字型行距*/
+}
+
+a {
+    text-decoration: none;          /*所有字體*/
+    color:black
+}
+
+ul {
+    list-style: none;
+}
+
+h1 {
+    font-family: 'arial', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(255, 137, 2);
+    color:black;
+    font-size: 40px;
+    text-transform: capitalize;         /*heading 第一個字大階*/
+    margin: 0px;
+    padding: 50px;
+}
+
+/* Nav Bar */
+.navbar {
+    background: #ffaf4e;
+    padding: 1rem 0;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: left;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-menu a {
+    color: rgb(2, 2, 2);
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+}
+
+.nav-menu a:hover{
+    color: rgb(254, 233, 213);
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+/* 兩欄佈局容器 */
+.layout-container {
+    display: flex;           /* Flexbox ← 關鍵 */
+    gap: 2rem;              /* 兩欄間距 */
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    min-height: 70vh;
+}
+
+/* Main 左欄 */
+.main {
+    flex: 1;                /* 佔剩餘空間 */
+    /*margin: 0 40px;*/     /*更多空位*/
+}
+
+article {
+    padding: 2rem;
+    background: #f9f9f9;
+    border-radius: 10px;
+}
+
+article h1 {
+    margin-bottom: 1rem;
+}
+
+/* Aside 右欄 */
+.aside {
+    width: 300px;           /* 固定寬度 */
+    flex-shrink: 0;         /* 不縮小 */
+    background-color: rgb(254, 246, 238);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    min-width: 200px;
+    height: fit-content;      /* 只佔內容高 */
+    max-height: 400px;        /* 或上限 */
+}
+
+aside h4 {
+    margin-bottom: 1rem;
+    background-color: rgb(255, 137, 2);
+    color: #ffffff;
+    text-align: left;
+    padding: 10px;
+    text-transform: capitalize;
+    font size: 20px;
+}
+
+aside div {
+    background: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.post-menu {
+    font-size:20px;
+}
+
+.post-menu li {
+    border-bottom: 1px solid black;
+    padding: 10px;
+}
+
+aside a {
+    padding left:10px;
+    margin: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Dropdown */
+.dropdown {
+    position: relative;      /* 定位基準 */
+    display: inline-block;
+}
+
+.dropbtn {
+    padding: 0.5rem 1rem;    /* 同其他連結 */
+}
+
+.dropdown-content {
+    display: none;           /* 預設隱藏 */
+    position: absolute;
+    background: rgb(237, 231, 231);
+    min-width: 180px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 0 0 10px 10px;
+    top: 100%;               /* 正好在按鈕下方 */
+    left: 0;
+    flex-direction: column;  /* 垂直排列 */
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 0;
+}
+
+.dropdown-content li {
+    width: 100%;
+}
+
+.dropdown-content a {
+    color: rgb(22, 22, 22);
+    padding: 0.8rem 1.5rem;
+    display: block;          /* 填滿 li */
+    transition: all 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    background: rgb(255, 137, 2);
+    color:white;
+}
+
+/* Hover 展開 ← 關鍵 */
+.dropdown:hover .dropdown-content {
+    display: flex;
+}

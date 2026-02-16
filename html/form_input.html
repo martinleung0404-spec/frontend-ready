@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="color: blueviolet;font-size: 600%;"
+    <h1>Input form</h1>
+>
+    <label>
+        <div style="text-align: center;">
+        <div>
+            <label for="name">NAMe:</label>
+            <input 
+                type="text"
+                id="name"
+                name="name"
+                placeholder="enter your name"
+                minlength="3"
+                maxlength="10"
+                required>    
+        </div>
+        <br>
+        <div>
+            <label for="email">EMAil:</label>
+            <input type="email" id="email">
+        </div>
+        <br>
+        <div>
+            <label for="disable">disable:</label>
+            <input
+                type="text"
+                id="disable"
+                name="disable"
+                placeholder="enter your disabled text"
+                disabled
+                value="abc@abc.com">
+        </div>
+        <br>
+        <div>
+            <label for="password">PASSword:</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="don't forget your password 12345678"
+                minlength="3"
+                maxlength="25"
+                required>         
+        </div>
+        <br>
+        <hr>   
+        <div>
+            <label for="product">Product</label>
+            <select name="product" id="product" multiple size="4">
+                <option value="iphone">iphone</option>  
+                <option value="imac">imac</option>  
+                <option value="ipad">ipad</option> 
+                <option value="steve jobs"selected>steve jobsssssssssssssssssssssssssss</option>   
+                <option value="macbook">macbk</option>  
+            </select>
+            <br>
+            <hr>
+        </div>
+        <br>
+        <div>
+            <textarea
+                    name="message" 
+                    id="message"
+                    placeholder="type here, type more, type type type"
+                    rows="4"
+                    cols="20"
+                    style="resize: none"
+                    >
+            </textarea>
+        <br>
+        </div>
+        <div>
+            <label for="html">html</label>
+            <input type="checkbox" id="html" name="languages"value="html">
+            
+            <label for="javascript">javascript</label>
+            <input type="checkbox" id="javascript" name="languages"value="javascript">
+
+            <label for="css">css</label>
+            <input type="checkbox" id="css" name="languages"value="css">
+
+        </div>
+        <br>
+        </div> 
+            <label for="small">small</label>
+            <input type="radio" id="small" name="size" value="small">
+            <br>
+
+            <label for="medium">medium</label>
+            <input type="radio" id="medium" name="size" value="medium">
+            <br>
+
+            <label for="large">large</label>
+            <input type="radio" id="large" name="size" value="large">
+            <br>
+
+                <div>
+                    <label for="color">color</label>
+                    <input type="color" id="color" name="color">
+                </div>
+                <div>
+                    <label for="date">date</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div>
+                    <label for="time">time</label>
+                    <input type="time" id="time" name="time">
+                </div>
+                <div>
+                    <label for="week">week</label>
+                    <input type="week" id="week" name="week">
+                </div>
+                <div>
+                    <label for="month">month</label>
+                    <input type="month" id="month" name="month">
+                </div>
+                <div>
+                    <label for="url">url</label>
+                    <input type="url" id="url" name="url">
+                </div>
+                <div>
+                    <label for="range">range</label>
+                    <input type="range" id="range" name="range" min="0" max="100" step="5" value="50" style="width:300px">
+                </div>
+        <div>
+            <button type="submit">SUBmit</button>    
+        </div>
+        <br>
+    </div>
+
+    <audio src="./src/bgm-training 1.mp3" type="audio/mp3" controls>        
+    </audio>
+
+    <audio controls>
+        <source src="./src/bgm-training 1.mp3" type="audio/mp3">
+        <p>your browser does not support the audio element.</p>
+    </audio>
+
+    <audio autoplay>
+        <source src="./src/bgm-training 1.mp3" type="audio/mp3">
+        <p>your browser does not support the audio element.</p>
+    </audio>
+
+    <audio controls loop>
+        <source src="./src/bgm-training 1.mp3" type="audio/mp3">
+        <p>your browser does not support the audio element.</p>
+    </audio>
+
+    <video width="400" height="300" controls src="./src/man_Surf_1920x1080.mp4"
+        type="video/quicktime"> 
+        <source src="./src/man_Surf_1920x1080.mp4" type="video/quicktime">
+        <p>your browser does not support the audio element.</p>
+    </video>
+
+</body>
+</html>

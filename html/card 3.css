@@ -1,0 +1,143 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family:'Times New Roman', Times, serif;
+    line-height: 1.5;
+    background-color: #22264a;
+
+    padding:40px 20px;
+    min-height: 100vh;               /*字型行距*/
+    background-color: rgb(7, 7, 72);
+    margin:0;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    background-color: #fff;
+    max width: 1100px;
+    margin: 0 auto 20px;
+}
+
+article {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+}
+
+.card {
+    padding:20px;
+    /*border:1px solid red;*/
+    text-align:center;
+
+    flex-shrink:0;
+    min-width:300px;
+    box-shadow:1px 1px 2px 2px rgba(0, 0, 0, 0.3)
+}
+
+header {
+    font-size:25px;
+    background-color:whitesmoke;
+    /*border:1px solid red;*/
+    margin-top:55px;
+    padding:10px;
+    border-radius:3px;
+}
+
+
+.card.card-pro header {
+    background:linear-gradient(to right, lightblue, purple);
+}
+
+.card.card-enterprise header {
+    background: linear-gradient(to right, pink, orange);
+}
+
+.card.card-pro header,                  /*同時改兩張card header 顏色*/
+.card.card.card-enterprise header {
+    color:#fff
+}
+
+section {
+    width:260px;
+    margin:20px auto;
+}
+
+.price {                         /*price 的尺寸*/
+    font-size: 40px;
+    font-weight: 900;
+}
+
+sup {                            /*price 細字的尺寸*/
+    font-size:20px;
+    letter-spacing: 3px;
+}
+
+span {
+    font-size:20px;
+}
+
+strong {
+    font-size:22px;
+}
+
+.content {
+    font-size:22px;
+    margin:25px auto;
+}
+
+a,
+.card-pro a:hover {
+    padding: 15px 100px;
+    background-color: #fff;
+    border:2px solid black;
+    border-radius:5px;
+    /*display:block;*/
+    text-decoration: none;
+    color:black;
+    text-transform:capitalize;
+    font-size:20px;
+    margin:35px auto;
+}
+
+a:hover,
+.card-pro a {
+    color: #3feeeb;
+}
+
+a:hover,
+.card-pro a {
+    color:white;
+    background-color: black;
+}
+
+ul {
+    list-style-type:none;
+    text-align:left;
+    font-size:20px;
+    line-height:1.7;
+    margin:40px;
+    padding:10px;
+}
+
+.fa-circle-check {
+    color:rgb(25, 236, 123);
+    letter-spacing: 1px;
+    font-size:14px;
+    padding:10px;
+}
+
+@media (max-width:768px){           /*set 尺寸令入面 items 一定打直*/
+    article {                          /*呢兩個 setting 要係 media query 入面*/
+        flex-direction: column;
+    }
+    .card {
+    margin: 2rem;
+    padding:40px 30px;
+}
+}

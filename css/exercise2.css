@@ -1,0 +1,63 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: whitesmoke;
+}
+
+.container {
+    width:400px;
+    margin:150px auto;          /*auto 永遠置中功能*/
+}
+
+.card {
+    background:#373f4d;
+    color:#fff;
+    border-radius:5px;
+    padding:60px 40px;
+    box-shadow: 1px 1px 3px 3px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.card h1 {
+    font-size:28px;
+    font-weight:100px;
+}
+
+.card p {
+    margin:15px;
+    font-size:13px;
+}
+
+.card .form-group {
+    padding: 20px 0px;
+    margin:30px,0px,15px;
+}
+
+.card input {            /*input唔係class，只係element,唔駛"."*/
+    padding:14px,0;
+    width:300px;
+}
+
+.card input[type="text"] {            
+    font-size:12px;
+    padding: 14px;
+}
+
+.card button {
+    width:300px;
+    padding:14px 0px;
+    background: linear-gradient(to right,rgb(238,113,11),rgb(238,155,11));
+    cursor: pointer;
+    font-size:18px;
+    color: white;
+}
+
+.card button:hover {
+    background: linear-gradient(to right,rgb(238,155,11),rgb(238, 113, 11));
+    cursor: pointer;
+}

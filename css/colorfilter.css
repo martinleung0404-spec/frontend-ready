@@ -1,0 +1,49 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: whitesmoke;
+}
+
+.container {
+    max-width:900px;
+    margin:70px auto;
+}
+h1{
+    background: #333；
+}
+
+img {
+    /*max-width:100%;
+    filter:grayscale(100%);  /*灰scale*/
+    /*filter:blur(5px);*/
+    /*filter:contrast(50%);*/
+    /*filter:drop-shadow(10px 10px 5px red);*/
+    /*filter:hue-rotate(180deg);*/
+    /*filter:invert(100%);
+    filter:opacity(50%);
+    filter:saturate(200%);*/
+    /*filter:sepia(100%);*/
+    /*filter:grayscale(100%) blur(5px) sepia(50%);*/
+    filter:none;
+}
+img:hover {                          /*跳動 效果*/
+    filter: grayscale(0%) hue-rotate(35deg);
+    animation: doubleBounce 1.2s ease-out;
+}
+
+@keyframes doubleBounce {           /*跳動 效果*/
+    0%, 60%, 100% { 
+        transform: translateY(0); 
+    }
+    30% { 
+        transform: translateY(-25px); 
+    }
+    50% { 
+        transform: translateY(-12px); 
+    }
+}

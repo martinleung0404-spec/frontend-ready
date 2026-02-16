@@ -1,0 +1,158 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.5;               /*字型行距*/
+}
+
+a {
+    text-decoration: none;          /*所有字體*/
+    color:black
+}
+
+ul {
+    list-style: none;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #000 0%, #333 100%);
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+}
+
+.nav-brand {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.nav-menu li a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.icon {
+    display: none;
+    font-size: 24px;
+    color: white;
+}
+
+@media screen and (max-width: 600px) {
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        flex-direction: column;
+    }
+    .nav-menu.responsive {
+        display: flex;
+    }
+    .icon {
+        display: block;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Dropdown */
+.dropdown {
+    position: relative;      /* 定位基準 */
+    display: inline-block;
+}
+
+.dropbtn {
+    padding: 0.5rem 1rem;    /* 同其他連結 */
+}
+
+.dropdown-content {
+    display: none;           /* 預設隱藏 */
+    position: absolute;
+    background: rgb(237, 231, 231);
+    min-width: 180px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 0 0 10px 10px;
+    top: 100%;               /* 正好在按鈕下方 */
+    left: 0;
+    flex-direction: column;  /* 垂直排列 */
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 0;
+}
+
+.dropdown-content li {
+    width: 100%;
+}
+
+.dropdown-content a {
+    color: rgb(22, 22, 22);
+    padding: 0.8rem 1.5rem;
+    display: block;          /* 填滿 li */
+    transition: all 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    background: rgb(255, 137, 2);
+    color:white;
+}
+
+/* Hover 展開 ← 關鍵 */
+.dropdown:hover .dropdown-content {
+    display: flex;
+}

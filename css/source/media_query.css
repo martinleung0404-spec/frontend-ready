@@ -1,0 +1,50 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@media screen and (max-width: 1200px) {
+    .widescreen {
+        background:coral;
+    }
+}
+
+@media (max-width:992px){
+        .normal {
+            background:lightblue;       /*set device max width, 細個就著燈*/
+        }
+}
+
+@media (max-width:768px){
+        .tablet {
+            background:lightgreen;      /*set device max width, 細個就著燈*/
+        }
+}
+
+@media (max-width:576px){
+        .phone {
+            background:lightcoral;      /*set device max width, 細個就著燈*/
+        }
+}
+
+@media (orientation:landscape){
+    .landscape {
+        background: yellow;             /*闊到某個長度會變黃色*/
+    }
+}
+@media (max-height:500px){
+    .height {
+        background: lightseagreen;             /*小於500px會變色*/
+    }
+}
+
+@media (min-width:768px) and (max-width:991px){
+    body{
+        background: #333;               /*768-991px 背景變黑色*/
+    }
+}

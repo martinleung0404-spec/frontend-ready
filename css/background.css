@@ -1,0 +1,55 @@
+body{
+    font-family:'noto sans tc', Times, serif;
+    margin:0;
+}
+
+.hero{
+    height:100vh;      /*用盡100%*/
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    padding: 0 20px;
+        color: antiquewhite;        /*text*/
+        font size:40px;
+
+.hero p {
+    font size:18px;
+    color: white;
+}
+
+.hero a {
+    text-decoration:none;         /* regular link*/
+    color:#333;
+}
+
+/*hover*/
+.hero a:hover{
+    color:rgb(255, 80, 235);
+}
+
+/*focus 加個 box*/
+.hero a:focus{
+    outline:2px solid coral;
+}
+
+/*visited*/
+.hero a:visited{
+    color red;
+}
+
+
+    /*Background Color*/
+    background-color:orange;
+    
+    /*Background image*/
+    background-image: url(./black\ paper\ bg.avif);
+    background-repeat: repeat;                      /*細張bg圖用*/
+    background-size: cover;                         /*bg自動fit screen*/
+    background-position: center;
+
+    /*Background Color linear gradient*/
+    background: linear-gradient(to bottom right,coral,lightgreen);
+    
+}
+

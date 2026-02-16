@@ -1,0 +1,133 @@
+/* 外層：明顯白色方格 */
+.page-container {
+  background-color: #ffffff;           /* 純白 */
+  border-radius: 20px;                /* 大圓角 */
+  padding: 32px;                      /* 內留白 */
+  max-width: 1250px;                  /* 稍寬一點 */
+  margin: 0 auto 40px;                /* 置中 + 下方留白 */
+  box-shadow: 
+    0 20px 40px rgba(0,0,0,0.15),    /* 大陰影 */
+    0 1px 3px rgba(0,0,0,0.1);       /* 小陰影 */
+}
+
+.pricing {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.pricing-cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap; /* 手機可自動換行 */
+}
+
+.plan {
+  flex: 1 1 280px;        /* 最小寬度約 280px */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 24px 20px;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+/* Trial 左邊有紅框 */
+.plan-trial {
+  border: 2px solid #ddd;;
+}
+
+/* Gold 上方紅色小 badge-topseller */
+.plan-gold .plan-badge {
+  display: inline-block;
+  background: #f04444;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.plan-header {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.plan-name {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.plan-price {
+  display: flex;
+  flex-direction: column;  /* 垂直排列 */
+  align-items: flex-start; /* 左對齊 */
+  line-height: 1;
+}
+
+.currency {
+  font-size: 20px;
+  margin-bottom: -4px;     /* 稍微重疊 */
+}
+
+.amount {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.plan-price .per {
+  display: block;
+  font-size: 14px;
+  font-weight: normal;
+  color: #555;
+}
+
+.plan-cta {
+  margin: 16px 0;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 10px 0;
+  background: #0052cc;
+  color: #fff;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.plan-features li {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* 選頁面中所有 $ 符號 */
+*:not(.amount) $ {
+  font-size: 0.6em;  /* 變 60% 大小 */
+  vertical-align: top; /* 頂部對齊 */
+}
+
+/* 1. 整個頁面背景變黑色 */
+body {
+  background-color: #071f53;  /* 底色 */
+  color: #323336;             /* 文字變色 */
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+
+.title-logo {
+  width: 60px;                /* logo 寬度 */
+  height: 60px;               /* logo 高度 */
+  object-fit: contain;        /* 保持比例 */
+}

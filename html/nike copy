@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nav Bar 教學試用</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 導航列 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href='./src/img/nike logo.jpg' class="logo">nike</a>
+      
+      <!-- 桌面選單 -->
+      <ul class="nav-menu">
+        <li><a href="/">首頁</a></li>
+        <li><a href="/products">產品</a></li>
+        <li><a href="/football">Football</a></li>
+        <li><a href="/cart">🛒 購物車</a></li>
+      </ul>
+      
+      <!-- 漢堡按鈕（手機用） -->
+      <div class="mobile use">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 頁面內容（測試滾動固定） -->
+  <div style="height: 200vh; padding-top: 100px;">
+    <h1>nike 的網站內容...</h1>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

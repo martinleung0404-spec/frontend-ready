@@ -1,0 +1,40 @@
+h1 {
+    background-color: rgba(183, 26, 141, 0.831);
+    text-align: center;
+    color:white;
+    text-transform: capitalize
+    padding: 5px;
+    border-radius: 20px;        /* fillet*/
+    font-size: 48px;
+    font-family: 'Noto Sans TC', sans-serif;
+    font-weight: 1000;
+    margin-bottom: 20px;
+}
+h1:hover {
+    background-color: rgba(242, 149, 149, 0.902);
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+h3{
+    color:blueviolet
+}
+
+h3:hover {
+    transform: translateY(-3px);
+}
+
+*{
+    padding: 0px;
+    margin:0px;
+}
+
+li {
+    font-family: verdana;
+    font size: 20px;
+    list-style-type: none;
+    margin: 0px;
+    text-transform: uppercase;
+    line-height: 1.5;
+    padding: 0pxx§
+}

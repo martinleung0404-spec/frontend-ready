@@ -1,0 +1,63 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:50px;
+    min-height:100vh;
+    padding:20px 0;
+}
+
+.container {
+    max-width:900px;
+    margin:20px auto;
+    padding:20px;   
+    background: coral;
+    border: 2px solid rgb(255, 39, 39);
+    height:50vh;        /*高度黎限制字體*/
+    weight:100vw;
+}
+
+h1 {
+    font-size: 7vh;    /*rem按 比例來改:2倍16px font size*/
+    padding: 0.3rem 0;
+}
+
+p {
+    font-size:1rem;
+    margin: 1rem 0;
+}
+
+ul{
+    font-size:1.5rem;    /*em咩黎? 按上一層尺寸做比例*/
+}
+
+button{
+    padding:1em 2em;
+    background-color: black;
+    border:none;
+    color:white;
+    border-radius: 1000px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position:relative;   
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button::after{
+    content: '';
+    position:absolute;
+    height:100%;
+    width:100%;
+    border-radius:1000px;
+    background: red;
+    background image: linear-gradient(to bottom right,#008cff,#e100ff);
+    z-index:-1;
+}
+button:hover{
+    z-index:0;
+    box-shadow:40px 0 100px #008cff, -40px 0 100px #e100ff
